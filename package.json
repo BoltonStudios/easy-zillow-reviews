@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/BoltonStudios/easy-zillow-reviews#readme",
   "devDependencies": {
-    "@wordpress/scripts": "^36.1.0"
+    "@wordpress/scripts": "^37.3.0"
   },
   "overrides": {
     "serialize-javascript": "^7.1.2",

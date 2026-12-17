@@ -24,7 +24,7 @@
     "@wordpress/scripts": "^36.1.0"
   },
   "overrides": {
-    "serialize-javascript": "^7.1.2",
+    "serialize-javascript": "^7.1.5",
     "uuid": "^11.1.1",
     "postcss-selector-parser": "^7.1.6",
     "smol-toml": "^1.9.1",
